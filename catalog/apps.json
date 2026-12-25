@@ -1,0 +1,223 @@
+[
+  {
+    "id": "powertoys",
+    "name": "PowerToys",
+    "publisher": "Microsoft",
+    "category": "customization",
+    "tags": [
+      "utilities",
+      "windows",
+      "productivity"
+    ],
+    "license": "MIT",
+    "repository": "https://github.com/microsoft/PowerToys",
+    "website": "",
+    "releases": "https://github.com/microsoft/PowerToys/releases",
+    "windows": "Windows 10 2004+ / 11",
+    "featured": true,
+    "description": {
+      "en": "A collection of tools that extend Windows, such as window layouts and bulk renaming.",
+      "de": "Werkzeugsammlung, die Windows erweitert, z. B. Fensterlayouts und Massenumbenennen."
+    }
+  },
+  {
+    "id": "windows-terminal",
+    "name": "Windows Terminal",
+    "publisher": "Microsoft",
+    "category": "development",
+    "tags": [
+      "terminal",
+      "command-line"
+    ],
+    "license": "MIT",
+    "repository": "https://github.com/microsoft/terminal",
+    "website": "",
+    "releases": "https://github.com/microsoft/terminal/releases",
+    "windows": "Windows 10 2004+ / 11",
+    "featured": false,
+    "description": {
+      "en": "A modern terminal with tabs and many appearance options.",
+      "de": "Modernes Terminal mit Tabs und vielen Darstellungsoptionen."
+    }
+  },
+  {
+    "id": "files",
+    "name": "Files",
+    "publisher": "files-community",
+    "category": "files",
+    "tags": [
+      "file-manager",
+      "fluent"
+    ],
+    "license": "MIT",
+    "repository": "https://github.com/files-community/Files",
+    "website": "https://files.community",
+    "releases": "https://github.com/files-community/Files/releases",
+    "windows": "",
+    "featured": true,
+    "description": {
+      "en": "A modern file manager with tabs, panes and tags.",
+      "de": "Moderner Dateimanager mit Tabs, Bereichen und Markierungen."
+    }
+  },
+  {
+    "id": "eartrumpet",
+    "name": "EarTrumpet",
+    "publisher": "File-New-Project",
+    "category": "utilities",
+    "tags": [
+      "audio",
+      "windows"
+    ],
+    "license": "Custom (see LICENSE in repository)",
+    "repository": "https://github.com/File-New-Project/EarTrumpet",
+    "website": "",
+    "releases": "https://github.com/File-New-Project/EarTrumpet/releases",
+    "windows": "Windows 10 1803+",
+    "featured": false,
+    "description": {
+      "en": "Volume control for individual apps and devices.",
+      "de": "Lautstärkeregelung für einzelne Apps und Geräte."
+    }
+  },
+  {
+    "id": "translucenttb",
+    "name": "TranslucentTB",
+    "publisher": "TranslucentTB",
+    "category": "customization",
+    "tags": [
+      "taskbar",
+      "transparency"
+    ],
+    "license": "GPL-3.0",
+    "repository": "https://github.com/TranslucentTB/TranslucentTB",
+    "website": "",
+    "releases": "https://github.com/TranslucentTB/TranslucentTB/releases",
+    "windows": "Windows 10 / 11",
+    "featured": true,
+    "description": {
+      "en": "Makes the taskbar transparent or translucent.",
+      "de": "Macht die Taskleiste transparent oder durchscheinend."
+    }
+  },
+  {
+    "id": "lively",
+    "name": "Lively Wallpaper",
+    "publisher": "rocksdanister",
+    "category": "customization",
+    "tags": [
+      "wallpaper",
+      "desktop"
+    ],
+    "license": "GPL-3.0",
+    "repository": "https://github.com/rocksdanister/lively",
+    "website": "",
+    "releases": "https://github.com/rocksdanister/lively/releases",
+    "windows": "Windows 10 / 11",
+    "featured": true,
+    "description": {
+      "en": "Animated wallpapers from videos, GIFs and web pages.",
+      "de": "Animierte Hintergründe aus Videos, GIFs und Webseiten."
+    }
+  },
+  {
+    "id": "rainmeter",
+    "name": "Rainmeter",
+    "publisher": "Rainmeter",
+    "category": "customization",
+    "tags": [
+      "widgets",
+      "desktop"
+    ],
+    "license": "GPL-2.0",
+    "repository": "https://github.com/rainmeter/rainmeter",
+    "website": "https://www.rainmeter.net",
+    "releases": "https://github.com/rainmeter/rainmeter/releases",
+    "windows": "Windows 7 SP1+",
+    "featured": false,
+    "description": {
+      "en": "Desktop widgets and skins.",
+      "de": "Desktop-Widgets und Skins."
+    }
+  },
+  {
+    "id": "flow-launcher",
+    "name": "Flow Launcher",
+    "publisher": "Flow-Launcher",
+    "category": "productivity",
+    "tags": [
+      "launcher",
+      "search"
+    ],
+    "license": "MIT",
+    "repository": "https://github.com/Flow-Launcher/Flow.Launcher",
+    "website": "https://flowlauncher.com",
+    "releases": "https://github.com/Flow-Launcher/Flow.Launcher/releases",
+    "windows": "Windows 10+",
+    "featured": false,
+    "description": {
+      "en": "Quickly search files and start apps from the keyboard.",
+      "de": "Dateien suchen und Apps per Tastatur starten."
+    }
+  },
+  {
+    "id": "sharex",
+    "name": "ShareX",
+    "publisher": "ShareX",
+    "category": "productivity",
+    "tags": [
+      "screenshot",
+      "screen-recording"
+    ],
+    "license": "GPL-3.0",
+    "repository": "https://github.com/ShareX/ShareX",
+    "website": "https://getsharex.com",
+    "releases": "https://github.com/ShareX/ShareX/releases",
+    "windows": "",
+    "featured": false,
+    "description": {
+      "en": "Screenshots, screen recording and optional file sharing.",
+      "de": "Screenshots, Bildschirmaufnahme und optionales Teilen."
+    }
+  },
+  {
+    "id": "7zip",
+    "name": "7-Zip",
+    "publisher": "Igor Pavlov",
+    "category": "files",
+    "tags": [
+      "archive",
+      "compression"
+    ],
+    "license": "LGPL (with unRAR restriction)",
+    "repository": "https://github.com/ip7z/7zip",
+    "website": "https://www.7-zip.org",
+    "releases": "https://github.com/ip7z/7zip/releases",
+    "windows": "",
+    "featured": false,
+    "description": {
+      "en": "File archiver with a high compression ratio.",
+      "de": "Packprogramm mit hoher Kompression."
+    }
+  },
+  {
+    "id": "notepad-plus-plus",
+    "name": "Notepad++",
+    "publisher": "Don Ho",
+    "category": "development",
+    "tags": [
+      "editor",
+      "text"
+    ],
+    "license": "GPL-3.0",
+    "repository": "https://github.com/notepad-plus-plus/notepad-plus-plus",
+    "website": "https://notepad-plus-plus.org",
+    "releases": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases",
+    "windows": "",
+    "featured": false,
+    "description": {
+      "en": "Lightweight editor for text and source code.",
+      "de": "Schlanker Editor für Text und Quellcode."
+    }
+  }
+]

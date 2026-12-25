@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ModShelf.App/ModShelf.App.csproj" />
+    <Project Path="src/ModShelf.Core/ModShelf.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ModShelf.Tests/ModShelf.Tests.csproj" />
+  </Folder>
+</Solution>
